@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🎉 Feliz Cumpleaños 🎂✨</title>
+
+<!-- Fuente Playfair Display -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ===========================
+   🌸 ESTILOS GENERALES
+   =========================== */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #ffe4f6, #ffdff4, #fff1fa);
+    overflow-x: hidden;
+}
+
+/* ===========================
+   🌸 MODAL INICIAL
+   =========================== */
+#modalOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 20;
+    backdrop-filter: blur(4px);
+}
+
+#modalBox {
+    background: white;
+    padding: 2.2em 2.7em;
+    border-radius: 20px;
+    text-align: center;
+    width: 85%;
+    max-width: 370px;
+    box-shadow: 0 0 30px rgba(255, 140, 200, 0.55);
+    animation: aparecerModal .8s ease;
+}
+
+/* TEXTO DEL MODAL */
+#modalBox h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 2.2em;
+    color: #d889b8;
+    font-weight: 500;
+    user-select: none;
+}
+
+@keyframes aparecerModal {
+    from { opacity: 0; transform: scale(.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+#modalBtn {
+    margin-top: 1.2em;
+    padding: 14px 28px;
+    font-size: 18px;
+    border: none;
+    border-radius: 14px;
+    background: #ff5fb4;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 5px 12px rgba(255, 0, 120, .4);
+    transition: .25s;
+}
+
+#modalBtn:hover {
+    transform: scale(1.09);
+    background: #ff3f9d;
+}
+
+/* ===========================
+   🌸 CONTENIDO PRINCIPAL
+   =========================== */
+#mainContent {
+    display: none;
+    padding: 25px 15px;
+    text-align: center;
+    animation: fadeInPage 1.3s ease forwards;
+}
+
+@keyframes fadeInPage {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* ===========================
+   🌸 CUADRO DE IMÁGENES
+   =========================== */
+#carrusel-imagenes {
+    width: 230px;
+    height: 230px;
+    margin: 0 auto;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 2px solid #ffb6da;
+    box-shadow: 0 0 18px rgba(255, 120, 200, 0.45);
+    margin-top: 20px;
+}
+
+#carrusel-imagenes img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 1;
+    transition: opacity 1s ease;
+}
+
+/* ===========================
+   🌸 TEXTO
+   =========================== */
+.text h1 {
+    font-family: "Playfair Display", serif; /* Cambio aplicado */
+    font-size: 2.4em;
+    color: #d14f9a;
+    margin-top: 18px;
+    animation: pop .8s ease;
+}
+
+@keyframes pop {
+    from { transform: scale(.7); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* ===========================
+   🌸 MENSAJE FINAL
+   =========================== */
+#felicitacion {
+    opacity: 0;
+    font-family: "Playfair Display", serif; /* Cambio aplicado */
+    font-size: 1.25em;
+    color: #7E5A46;
+    text-align: center;
+    margin-top: 2em;
+    font-weight: 500;
+    line-height: 1.65em;
+    transition: opacity 1.4s;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2em;
+    background: rgba(255,240,250,0.9);
+    border-radius: 18px;
+    box-shadow: 0 0 20px rgba(255,150,200,0.35);
+}
+
+.mostrar-felicitacion {
+    animation: aparecerTexto 1.45s forwards;
+}
+
+@keyframes aparecerTexto {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🌸 MODAL -->
+<div id="modalOverlay">
+    <div id="modalBox">
+        <h2 id="modalTitle">Presiona aquí Mi amor</h2>
+        <button id="modalBtn">Entrar</button>
+    </div>
+</div>
+
+<!-- 🎶 AUDIO -->
+<audio id="birthdayAudio" src="./Nueva carpeta/audiomass-output.mp3" preload="auto"></audio>
+
+<!-- 🌸 CONTENIDO PRINCIPAL -->
+<div id="mainContent">
+
+    <!-- 🌸 CUADRO DE IMÁGENES -->
+    <div id="carrusel-imagenes">
+        <img id="img-carrusel" src="https://i.pinimg.com/736x/d1/47/29/d14729c14659b7c609f96bedaba809d6.jpg">
+    </div>
+
+    <!-- 🌸 TÍTULO -->
+    <div class="text">
+        <h1>Feliz Cumpleaños Mi Amor 💗</h1>
+    </div>
+
+    <!-- 🌸 MENSAJE -->
+    <div id="felicitacion">
+        Mi amor lindo, no se como iniciar este texto no se tampoco que decir, estoy feliz estoy emocionado estoy contento porque justo hoy se cumple un año mas mi amor y no un año mas de cualquier cosa, si no un año mas de tu vida, ante todo quiero darte un FELIZ CUMPELAÑOS mi vida, y espero, y se que asi sera que sea un lindo un hermoso cumpleaños para ti mi amor, en el cual pases este dia lleno de alegria y de mucha emocion mi amor.
+        Espero y pido a Dios que este no sea tu ultimo cumpleaños ni mucho menos de los ultimos mi vida, cque te siga bendiciendo cada cumpleaños cada año cada mes cada dia cada hora cada minuto cada segundo y que jamas deje de hacerlo mi vida, que esas bendiciones vengan de muchos mas años y cumpleaños de la mano mi amor, en el cual tambien pido que cada uno este yo ahi mi vida, a tu lado cada dia mas feliz de estar contigo y obvio amandote mas mi vida entera.
+        Hoy en tu cumple quiero recordarte algo, recordarte lo maravillosa que eres lo increible que eres y lo unica que eres mi amor, esa mejor tan pero tan preciosa tanto por dentro como por fuera, y justo por eso y millones de cosas mas le agradezco a Dios de heberte colocado aqui en mi vida en mi mundo mi amor, estoy muy feliz de estar contigo y de compartir cada momento a tu lado mi vida, y que sean muchos mas momentos mi amor, millones y millones y muchos de ellos sea donde estemos juntos en el cumple de cada uno.
+        Junto a todos los cumples que vengan mi amor, tambien deseo y pido todo lo lindo todo lo bueno y todo lo hermoso para ti mi vida, no tienes idea de lo increible pero increible que eres y te mereces mas de lo que puedas querrer o pensar mi amor, y se que con la ayuda de Dios sera asi, porque alguien tan maravillosa es como minimo eso mi amor.
+        Te amoooo vida mia, y nuevamente feliz cumpleaños mi cielito bello, que Dios te bendiga hoy y siempre mi amor.
+        <br><br>
+        FELICES 19 MI OJITOS BONITOS, Te amo 💗
+    </div>
+</div>
+
+<!-- ===========================
+     🌸 SCRIPTS
+     =========================== -->
+<script>
+// Modal
+document.getElementById('modalBtn').onclick = function() {
+    document.getElementById('modalOverlay').style.display = 'none';
+    document.getElementById('mainContent').style.display = 'block';
+
+    const audio = document.getElementById('birthdayAudio');
+    audio.currentTime = 0;
+    audio.play().catch(()=>{});
+
+    setTimeout(mostrarFelicitacion, 3500);
+};
+
+// Mostrar felicitación
+function mostrarFelicitacion() {
+    document.getElementById('felicitacion').classList.add('mostrar-felicitacion');
+}
+
+// Carrusel suave (fade)
+(function(){
+    const imagenes = [
+        "https://i.pinimg.com/736x/d1/47/29/d14729c14659b7c609f96bedaba809d6.jpg",
+        "https://i.pinimg.com/736x/c4/b2/c0/c4b2c01d4119dd00e728e2439b2de01a.jpg",
+        "https://i.pinimg.com/736x/43/eb/18/43eb18f0cbdcc9dfdeaa202fadd8b482.jpg",
+        "https://i.pinimg.com/736x/a4/36/c7/a436c723bb6d7b11e0b4ba4ba37f2d59.jpg"
+    ];
+
+    let actual = 0;
+    const img = document.getElementById('img-carrusel');
+
+    setInterval(() => {
+        img.style.opacity = 0;
+
+        setTimeout(() => {
+            actual = (actual + 1) % imagenes.length;
+            img.src = imagenes[actual];
+            img.style.opacity = 1;
+        }, 1000);
+
+    }, 2000);
+})();
+</script>
+
+</body>
+</html>
